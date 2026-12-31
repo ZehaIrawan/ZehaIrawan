@@ -1,7 +1,7 @@
 
 ## Hi there, I'm Zeha 👋
 
-Check out my portfolio [here](https://zehairawan.com/)
+I'm a Product Engineer with 6+ years of experience building and scaling B2B and B2C SaaS products, from early-stage ideas to production-ready applications. I've collaborated with international teams across the US, Canada, Australia, Singapore, and Hong Kong, bringing a product-minded approach to solving business problems through technology.
  
 ## Connect with me
 
